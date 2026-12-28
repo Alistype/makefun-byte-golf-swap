@@ -1,1 +1,3 @@
-# makefun-byte-golf-swap
+# Byte Golf: swap case
+
+Node solution: `node s.mjs < input`
